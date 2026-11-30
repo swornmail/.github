@@ -26,8 +26,9 @@ domain — giving receivers a stable reputation key instead of a guess.
 
 The `-01` wire format is frozen. The Internet-Draft is written and not yet
 submitted to the IETF; it is not a standard. Two independent verifiers (Go,
-Rust) agree on 85 shared conformance vectors, and the rspamd module is checked
-against the Go reference by a 259-case record differential. There are no
+Rust) agree on 123 shared conformance vectors (74 token, 39 record and 10
+authorization cases), and the rspamd module is checked against the Go
+reference by a 266-case record differential. There are no
 public deployments.
 
 | Repo | Contents |
